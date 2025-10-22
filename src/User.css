@@ -1,0 +1,42 @@
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    /* flex-direction: column; */
+
+}
+
+.wrapper button{
+    border: none;
+    outline: none;
+    padding: 10px 15px;
+    font-size: 22px;
+    border-radius: 4px;
+    color: #fff;
+    cursor: pointer;
+}
+
+button:disabled{
+    opacity: 0.6;
+}
+p{
+    margin: 10px;
+    font-size: 30px;
+}
+
+.minus{
+    background-color: blue;
+}
+
+.plus{
+    background-color: red;
+}
